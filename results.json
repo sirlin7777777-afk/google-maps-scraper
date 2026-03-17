@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Brazil",
+    "place_id": "0x9c59c7ebcc28cf:0x295a1506f2293e63",
+    "latitude": -14.235004,
+    "longitude": -51.92528
+  },
+  {
+    "name": "Av. Engenheiro Carlos Carvalho, 1430 - Barra da Tijuca, Rio de Janeiro - RJ, 22775-040, Brazil",
+    "place_id": "0x9bd97dbd5bdfc9:0x9359f46c48704183",
+    "rating": 4.7,
+    "category": "Hotel",
+    "address": "This upscale hotel is a 4-minute walk from a bus stop, 1 km from Maria Lenk Aquatic Center and 3 km from the Qualistage concert hall.",
+    "phone": "+55 21 3348-1000",
+    "latitude": -22.971933999999997,
+    "longitude": -43.3749307
+  },
+  {
+    "name": "Av. Marquês de S. Vicente, 77 - Várzea da Barra Funda, São Paulo - SP, 01139-001, Brazil",
+    "place_id": "0x94ce59ac74be10af:0x31021f7831d8311e",
+    "rating": 4.7,
+    "category": "Rio Hotel by Bourbon São Paulo",
+    "address": "Set on a main road and surrounded by office blocks, this relaxed hotel is 5 km from Anhembi Convention Center, 11 km from São Paulo Cathedral and 15 km from Congonhas-São Paulo Airport.",
+    "phone": "+55 11 3393-6000",
+    "latitude": -23.5228558,
+    "longitude": -46.6603893
+  },
+  {
+    "name": "Av. Niemeyer, 769 - São Conrado, Rio de Janeiro - RJ, 22450-221, Brazil",
+    "place_id": "0x9bd69fcbb7ffed:0xef6b6062f52543cc",
+    "rating": 4.5,
+    "category": "Hotel",
+    "address": "Set in a 34-story cylindrical glass tower designed by a well-known architect, this high-end beachfront hotel is 8 km from Copacabana Beach and 17 km from iconic Christ the Redeemer statue.",
+    "phone": "+55 800 000 1563",
+    "latitude": -22.9980396,
+    "longitude": -43.2568208
+  },
+  {
+    "name": "Iguassu National Park - Rodovia Br 469, Km 32 - s/n - Foz do Iguaçu, PR, 85855-750, Brazil",
+    "place_id": "0x94f6ea78a7339559:0x58f47102f48b4a69",
+    "rating": 4.9,
+    "category": "Hotel",
+    "address": "Surrounded by rainforest and overlooking Iguaçu Falls, this genteel hotel inside Iguaçu National Park is 14 km from Foz do Iguaçu International Airport.",
+    "phone": "+55 45 2102-7000",
+    "latitude": -25.684177299999998,
+    "longitude": -54.438851799999995
+  },
+  {
+    "name": "Brasília - Federal District, Brazil",
+    "place_id": "0x935a3cbcfd8cdcbd:0x6882ff8d3e7981e8",
+    "rating": 4.7,
+    "category": "Hotel",
+    "address": "SHTN Trecho 01 Conjunto 01, Setor de Hotéis e Turismo Norte",
+    "phone": "+55 61 3306-9000",
+    "latitude": -15.7883237,
+    "longitude": -47.8307474
+  },
+  {
+    "name": "Av. Lúcio Costa, 9600 - Barra da Tijuca, Rio de Janeiro - RJ, 22795-007, Brazil",
+    "place_id": "0x9bdb71850ae80d:0xd28011cb74ca578e",
+    "rating": 4.7,
+    "category": "Resort hotel",
+    "address": "This upscale beachfront hotel is opposite Marapendi lagoon, and 2 km from the boutiques and restaurants of Barra da Tijuca.",
+    "phone": "+55 21 3797-1234",
+    "latitude": -23.010216699999997,
+    "longitude": -43.3719988
+  },
+  {
+    "name": "R. Barata Ribeiro, 550 - Copacabana, Rio de Janeiro - RJ, 22040-001, Brazil",
+    "place_id": "0x9bd5449dd3a395:0x4e6a2accb8cfb6db",
+    "rating": 4.3,
+    "category": "Hotel",
+    "address": "A 7-minute walk from Copacabana Beach on the Atlantic Ocean, this functional, high-rise hotel is an 8-minute walk from the nearest metro station and 20 km from BarraShopping mall.",
+    "phone": "+55 21 3445-9666",
+    "latitude": -22.970876399999998,
+    "longitude": -43.189057
+  },
+  {
+    "name": "Iberostar Waves Bahia - BA-099, Km 56 - Açu da Torre, Mata de São João - BA, 48280-000, Brazil",
+    "place_id": "0x716fffa8345396b:0x80b84e372362d04a",
+    "rating": 4.8,
+    "category": "Resort hotel",
+    "address": "Next to Praia do Forte beach, this upscale, all-inclusive resort hotel is 8 km from the 16th-century Castelo de Garcia d'Ávila and 10 km from the Reserva da Sapiranga.",
+    "phone": "+55 71 3676-4200",
+    "latitude": -12.5499241,
+    "longitude": -37.9890645
+  },
+  {
+    "name": "Pestana Rio Atlântica - Av. Atlântica, 2964 - Copacabana, Rio de Janeiro - RJ, 22070-000, Brazil",
+    "place_id": "0x9bd546e9f41ff1:0xbe264f1f33ad2d0e",
+    "rating": 4.4,
+    "category": "Hotel",
+    "address": "Av. Atlântica, 2964 - Copacabana",
+    "phone": "+55 21 3816-8500",
+    "latitude": -22.9749894,
+    "longitude": -43.187955099999996
+  },
+  {
+    "name": "R. Xavier da Silveira, 112 - Copacabana, Rio de Janeiro - RJ, 22061-010, Brazil",
+    "place_id": "0x9bd5403eb5d377:0x3ec8529b5d309266",
+    "rating": 3.9,
+    "category": "Hotel",
+    "address": "Set in a high-rise building, this contemporary hotel is 4 blocks from Copacabana Beach and 11 km from the Christ the Redeemer statue.",
+    "phone": "+55 21 2128-7000",
+    "latitude": -22.9761162,
+    "longitude": -43.1931419
+  },
+  {
+    "name": "Arena Copacabana Hotel - Av. Atlântica, 2064 - Copacabana, Rio de Janeiro - RJ, 22021-001, Brazil",
+    "place_id": "0x9bd55100989b4f:0xae4dfae175bc7f2e",
+    "rating": 4.6,
+    "category": "Hotel",
+    "address": "Across the street from Copacabana Beach, this modern hotel is a 7-minute walk from a metro station and 15 km from the Christ the Redeemer statue.",
+    "latitude": -22.9690546,
+    "longitude": -43.1817685
+  },
+  {
+    "name": "Av. das Cataratas, 12280 - Km 21 - Parque Nacional, Foz do Iguaçu - PR, 85859-899, Brazil",
+    "place_id": "0x94f691b23e6450c7:0xa6e467d37eda526d",
+    "rating": 4.5,
+    "category": "Hotel",
+    "address": "Within Iguaçu National Park, this refined resort is a 7-minute walk from Thermas Parque Aquático Cataratas water park and 3 km from Aeroporto Internacional de Foz do Iguaçu/Cataratas.",
+    "phone": "+55 45 3521-8088",
+    "latitude": -25.612490599999997,
+    "longitude": -54.484813599999995
+  },
+  {
+    "name": "Av. Cristiano Machado, 4001 - Ipiranga, Belo Horizonte - MG, 31160-413, Brazil",
+    "place_id": "0xa69a61fc4f7a4b:0x8d25db686872cb31",
+    "rating": 4.7,
+    "category": "Hotel",
+    "address": "Fronting a major thoroughfare in north Belo Horizonte, this refined hotel is a 15-minute walk from a metro station and 10 km from football matches at Estadio Mineirão.",
+    "phone": "+55 31 3429-4001",
+    "latitude": -19.876279,
+    "longitude": -43.9290131
+  },
+  {
+    "name": "R. da Consolação, 2303 - Consolação, São Paulo - SP, 01301-100, Brazil",
+    "place_id": "0x94ce582d9cf42fcd:0xec2858cb9ec7caed",
+    "rating": 4.0,
+    "category": "Hotel",
+    "address": "Set in a colorful building in the Consolação district, this modern hotel is a minute's walk from a metro station and a 15-minute walk from the Museu de Arte de São Paulo.",
+    "phone": "+55 11 3123-7755",
+    "latitude": -23.5549173,
+    "longitude": -46.661586299999996
+  },
+  {
+    "name": "Rod.Mal.Rondon, Km. 444 3, s/n - Zona Rural, Lins - SP, 16400-970, Brazil",
+    "place_id": "0x94be15c253bf41a9:0x8f751fa40ffc0685",
+    "rating": 4.7,
+    "category": "Hotel",
+    "address": "On sprawling grounds dotted with coconut trees, this lively all-inclusive resort off the BR-267 national highway is 4 km from Museu Histórico e Arqueológico de Lins.",
+    "phone": "+55 14 3533-6300",
+    "latitude": -21.691428,
+    "longitude": -49.7597883
+  },
+  {
+    "name": "Av. das Cataratas, 2930 - Vila Yolanda, Foz do Iguaçu - PR, 85853-000, Brazil",
+    "place_id": "0x94f69170ef650199:0xb2be1510b680f020",
+    "rating": 4.6,
+    "category": "Hotel",
+    "address": "Av. das Cataratas, 2930 - Vila Yolanda",
+    "phone": "+55 45 4052-3550",
+    "latitude": -25.566889999999997,
+    "longitude": -54.5581027
+  },
+  {
+    "name": "Rio Design Hotel - R. Francisco Sá, 17 - Copacabana, Rio de Janeiro - RJ, 22080-010, Brazil",
+    "place_id": "0x9bd53e9e7271b1:0xb298c6c74be1dacf",
+    "rating": 4.3,
+    "category": "Hotel",
+    "address": "Featuring floors designed in the style of famous Brazilian architects, this quirky, contemporary all-suite hotel is a 2-minute walk from both the nearest bus stop and Copacabana Beach.",
+    "phone": "+55 21 3222-8800",
+    "latitude": -22.9830096,
+    "longitude": -43.190674099999995
+  }
+]
